@@ -1,8 +1,12 @@
 # AETHERCAST // Atmospheric Telemetry Weather Dashboard
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-06B6D4?style=for-the-badge&logo=render&logoColor=white)](https://aethercast.onrender.com)
+
 A sleek, responsive, vanilla JavaScript Weather Dashboard web application powered by `fetch()`, `async/await`, and the free, keyless [Open-Meteo Public APIs](https://open-meteo.com/) (Geocoding API + Weather Forecast API).
 
-Designed for zero-dependency GitHub Pages deployment with strictly enforced **Loading**, **Error**, and **Success** UI states.
+🔗 **Live URL:** [https://aethercast.onrender.com](https://aethercast.onrender.com)
+
+Designed for zero-dependency deployment with strictly enforced **Loading**, **Error**, and **Success** UI states.
 
 ---
 
